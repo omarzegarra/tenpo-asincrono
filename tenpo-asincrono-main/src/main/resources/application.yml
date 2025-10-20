@@ -1,0 +1,15 @@
+spring:
+  r2dbc:
+    url: r2dbc:postgresql://postgres:5432/tenpo
+    username: demo
+    password: demo
+  sql:
+    init:
+      mode: never
+
+  redis:
+    host: redis       # nombre del servicio docker
+    port: 6379
+
+server:
+  port: 8080
